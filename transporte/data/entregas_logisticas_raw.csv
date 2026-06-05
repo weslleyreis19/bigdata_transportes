@@ -1,0 +1,641 @@
+id,tipo_carga,regiao,turno_saida,clima,veiculo,motorista_experiencia_anos,distancia_km,paradas_previstas,volume_entregas,idade_veiculo_anos,transito,prazo_horas,status_documentacao,risco_atraso,classe_risco_atraso
+4000,seca,interestadual,Madrugada,BOM,vuc,24,245,11,35,16,livre,8.1,OK,Moderado,1
+4001,Seca,METROPOLITANA,Manha,BOM,CAMINHAO TOCO,13,8,9,78,1,moderado,18.0,ok,Moderado,1
+4002,perigosa,,tarde,Bom,caminhao_toco,23,596,12,43,11,Livre,6.2,pendente,Alto,2
+4003,refrigerada,interior,noite,Bom,CARRETA,0,110,7,68,10,moderado,11.4,ok,Alto,2
+4004,seca,Metropolitana,manha,bom,CAMINHAO TOCO,3,562,2,50,17,Intenso,26.5,pendente,Alto,2
+4005,FRAGIL,litoral,MANHA,chuva,vuc,17,456,2,67,13,Intenso,18.5,ok,Alto,2
+4006,alto_valor,interior,Tarde,Chuva,caminhao toco,22,111,13,13,4,livre,19.5,pendente,Moderado,1
+4007,alto valor,LITORAL,Manha,chuva,VUC,15,515,11,69,17,MODERADO,12.7,ok,Alto,2
+4008,seca,INTERIOR,madrugada,chuva,vuc,1,405,18,50,2,intenso,5.6,ok,Baixo,0
+4009,refrigerada,interestadual,Tarde,Bom,VUC,23,528,15,77,4,livre,18.0,ok,Moderado,1
+4010,ALTO VALOR,serra,manha,CHUVA,Carreta,9,375,0,47,5,intenso,17.7,ok,Alto,2
+4011,Fragil,Litoral,Madrugada,temporal,VAN,3,270,1,73,7,moderado,16.3,Ok,Alto,2
+4012,alto_valor,Metropolitana,madrugada,temporal,Carreta,19,578,7,72,11,Livre,11.9,OK,Alto,2
+4013,Perigosa,serra,tarde,bom,VUC,9,473,12,52,2,Moderado,13.0,OK,Alto,2
+4014,REFRIGERADA,INTERESTADUAL,madrugada,bom,CAMINHAO TOCO,16,335,18,4,4,MODERADO,34.0,ok,Moderado,1
+4015,alto_valor,serra,MADRUGADA,Bom,VUC,8,835,12,73,13,livre,9.7,OK,Alto,2
+4016,Perigosa,LITORAL,manha,bom,Caminhao Toco,4,219,2,21,10,Intenso,17.0,OK,Moderado,1
+4017,seca,serra,Tarde,Bom,VAN,20,376,7,45,6,livre,18.0,Ok,Baixo,0
+4018,Alto Valor,interestadual,tarde,Bom,vuc,22,736,3,3,2,Livre,27.4,ok,Baixo,0
+4019,alto_valor,serra,TARDE,bom,vuc,15,613,17,22,9,moderado,2.0,ok,Alto,2
+4020,PERIGOSA,interestadual,Manha,Bom,VAN,18,400,4,42,5,BLOQUEIO,21.2,Pendente,Alto,2
+4021,fragil,interior,Madrugada,bom,Caminhao Toco,4,208,15,22,10,moderado,12.8,divergente,Moderado,1
+4022,PERIGOSA,INTERESTADUAL,TARDE,BOM,CAMINHAO TOCO,10,382,7,73,16,LIVRE,21.9,ok,Alto,2
+4023,ALTO VALOR,Interior,madrugada,bom,Carreta,1,648,15,43,6,livre,32.9,OK,Alto,2
+4024,refrigerada,Metropolitana,Manha,Bom,caminhao toco,8,817,8,31,0,MODERADO,11.3,Divergente,Alto,2
+4025,Fragil,serra,,bom,Vuc,19,878,15,15,3,LIVRE,10.9,ok,Moderado,1
+4026,Alto Valor,SERRA,madrugada,bom,VAN,25,656,9,31,9,INTENSO,10.6,pendente,Alto,2
+4027,,metropolitana,noite,chuva,vuc,14,455,7,68,4,moderado,24.3,ok,Moderado,1
+4028,refrigerada,INTERIOR,NOITE,Bom,VAN,9,469,6,18,9,INTENSO,12.1,OK,Moderado,1
+4029,FRAGIL,METROPOLITANA,madrugada,bom,carreta,24,369,12,4,0,moderado,2.0,pendente,Alto,2
+4030,alto valor,interior,manha,Chuva,Vuc,17,176,15,74,8,INTENSO,14.3,ok,Alto,2
+4031,seca,Serra,Madrugada,chuva,carreta,11,245,3,26,6,Livre,9.7,OK,Moderado,1
+4032,fragil,METROPOLITANA,Tarde,neblina,vuc,23,248,14,74,2,LIVRE,2.0,Pendente,Alto,2
+4033,alto_valor,litoral,NOITE,chuva,CAMINHAO TOCO,2,645,7,66,18,Moderado,16.1,OK,Alto,2
+4034,refrigerada,Serra,madrugada,bom,Carreta,6,377,17,57,2,moderado,17.6,OK,Alto,2
+4035,perigosa,interior,Tarde,Bom,van,12,125,11,6,1,Moderado,27.4,Ok,Baixo,0
+4036,REFRIGERADA,Interior,MADRUGADA,neblina,Carreta,8,607,0,14,0,moderado,20.4,Pendente,Moderado,1
+4037,perigosa,INTERIOR,manha,BOM,Carreta,14,193,1,77,12,moderado,6.6,ok,Moderado,1
+4038,seca,LITORAL,MADRUGADA,chuva,carreta,11,643,15,16,11,bloqueio,6.2,Pendente,Alto,2
+4039,Fragil,INTERESTADUAL,MANHA,temporal,carreta,25,195,13,3,18,Moderado,23.2,OK,Alto,2
+4040,refrigerada,litoral,MADRUGADA,NEBLINA,CARRETA,18,308,6,27,13,INTENSO,11.5,Pendente,Alto,2
+4041,Alto Valor,Serra,noite,Chuva,CARRETA,19,273,18,36,14,Moderado,30.4,Ok,Alto,2
+4042,Seca,interior,Noite,Bom,caminhao_toco,19,670,0,74,8,livre,8.3,OK,Baixo,0
+4043,,litoral,manha,chuva,CARRETA,17,229,6,71,11,MODERADO,2.0,Ok,Alto,2
+4044,alto_valor,Metropolitana,noite,chuva,van,1,830,8,14,11,MODERADO,30.5,Ok,Moderado,1
+4045,ALTO VALOR,INTERIOR,madrugada,chuva,carreta,12,486,8,57,8,livre,14.1,PENDENTE,Alto,2
+4046,REFRIGERADA,interestadual,MADRUGADA,bom,Caminhao Toco,22,784,18,39,2,moderado,17.3,PENDENTE,Alto,2
+4047,Fragil,Interestadual,noite,Chuva,CARRETA,6,538,6,33,0,Moderado,15.1,Ok,Alto,2
+4048,PERIGOSA,Interestadual,TARDE,TEMPORAL,van,21,783,5,55,1,BLOQUEIO,17.5,pendente,Alto,2
+4049,ALTO VALOR,Metropolitana,Tarde,Chuva,vuc,3,891,6,75,3,intenso,22.3,ok,Moderado,1
+4050,perigosa,SERRA,madrugada,Bom,VAN,1,651,12,49,3,Moderado,25.2,ok,Alto,2
+4051,seca,INTERIOR,noite,bom,caminhao_toco,10,683,9,3,9,moderado,4.3,ok,Alto,2
+4052,Perigosa,Interestadual,tarde,Chuva,carreta,23,92,13,66,16,intenso,8.9,ok,Alto,2
+4053,refrigerada,metropolitana,madrugada,chuva,CAMINHAO TOCO,10,166,13,9,3,MODERADO,24.0,pendente,Alto,2
+4054,Refrigerada,metropolitana,tarde,TEMPORAL,caminhao toco,8,11,7,6,14,intenso,5.2,ok,Alto,2
+4055,SECA,interior,noite,Bom,caminhao_toco,6,88,17,20,1,livre,7.8,ok,Moderado,1
+4056,seca,Litoral,Noite,Bom,carreta,14,782,15,79,14,livre,22.0,Ok,Alto,2
+4057,seca,Interestadual,tarde,Bom,Vuc,13,289,4,78,11,INTENSO,7.0,PENDENTE,Alto,2
+4058,ALTO VALOR,interestadual,Manha,bom,Caminhao Toco,16,134,18,57,10,Moderado,17.5,ok,Alto,2
+4059,Fragil,Metropolitana,Tarde,chuva,Caminhao Toco,7,348,0,59,13,Moderado,8.8,ok,Alto,2
+4060,seca,interestadual,,CHUVA,carreta,14,794,14,66,15,Moderado,12.6,ok,Alto,2
+4061,PERIGOSA,INTERESTADUAL,Madrugada,chuva,VAN,10,380,9,73,9,MODERADO,24.4,pendente,Alto,2
+4062,REFRIGERADA,Interestadual,noite,chuva,carreta,18,234,10,6,5,LIVRE,15.4,ok,Moderado,1
+4063,perigosa,serra,Noite,Bom,Van,3,718,6,38,3,Bloqueio,5.6,pendente,Alto,2
+4064,fragil,Litoral,NOITE,CHUVA,CAMINHAO TOCO,13,828,5,18,13,intenso,34.0,Ok,Alto,2
+4065,SECA,Litoral,manha,bom,CARRETA,6,89,15,14,11,intenso,13.0,ok,Alto,2
+4066,perigosa,interestadual,madrugada,Temporal,Vuc,13,44,16,76,16,intenso,24.0,ok,Alto,2
+4067,SECA,metropolitana,NOITE,temporal,vuc,1,41,6,33,6,livre,12.9,ok,Alto,2
+4068,ALTO VALOR,INTERESTADUAL,madrugada,Bom,van,16,312,9,60,16,moderado,24.9,ok,Alto,2
+4069,fragil,Interestadual,MANHA,bom,vuc,9,500,8,22,13,INTENSO,21.9,OK,Alto,2
+4070,PERIGOSA,interior,Madrugada,Chuva,CAMINHAO TOCO,17,493,14,41,8,moderado,10.2,Ok,Alto,2
+4071,refrigerada,METROPOLITANA,Noite,BOM,CARRETA,6,637,8,4,4,MODERADO,10.9,ok,Moderado,1
+4072,seca,INTERESTADUAL,tarde,temporal,VUC,20,669,4,37,12,Livre,10.0,pendente,Alto,2
+4073,Perigosa,Metropolitana,TARDE,Bom,CARRETA,16,342,15,67,7,INTENSO,12.4,Pendente,Alto,2
+4074,perigosa,INTERESTADUAL,madrugada,chuva,VAN,2,878,4,53,15,livre,10.4,Ok,Alto,2
+4075,PERIGOSA,Metropolitana,NOITE,neblina,Caminhao Toco,8,189,1,10,9,livre,8.9,ok,Moderado,1
+4076,refrigerada,litoral,Manha,chuva,van,21,681,0,46,13,moderado,11.4,OK,Moderado,1
+4077,perigosa,SERRA,tarde,bom,CARRETA,1,806,8,19,6,moderado,16.6,ok,Alto,2
+4078,fragil,INTERIOR,tarde,chuva,Caminhao Toco,20,805,9,77,13,LIVRE,7.0,pendente,Alto,2
+4079,SECA,litoral,tarde,bom,vuc,0,650,15,64,11,livre,22.2,DIVERGENTE,Alto,2
+4080,alto valor,interestadual,madrugada,BOM,VUC,14,252,4,8,9,INTENSO,14.3,Ok,Moderado,1
+4081,Perigosa,METROPOLITANA,Tarde,Bom,Carreta,11,355,16,5,13,livre,25.0,OK,Moderado,1
+4082,PERIGOSA,INTERIOR,manha,CHUVA,carreta,1,155,14,43,3,Moderado,30.8,OK,Alto,2
+4083,seca,metropolitana,tarde,bom,Van,22,621,6,26,7,Intenso,14.8,Ok,Moderado,1
+4084,Alto Valor,litoral,MANHA,Temporal,CARRETA,14,603,9,27,4,Livre,22.0,Pendente,Alto,2
+4085,Seca,interestadual,manha,bom,van,20,74,10,42,17,Livre,4.4,PENDENTE,Alto,2
+4086,fragil,INTERIOR,Tarde,neblina,VUC,15,733,11,41,6,INTENSO,2.0,ok,Alto,2
+4087,REFRIGERADA,metropolitana,MADRUGADA,Bom,CAMINHAO TOCO,5,357,5,73,7,moderado,17.5,OK,Alto,2
+4088,Perigosa,interestadual,MADRUGADA,bom,caminhao toco,23,250,18,33,0,moderado,14.3,OK,Moderado,1
+4089,Alto Valor,Interior,madrugada,Bom,carreta,8,748,9,8,12,Livre,11.0,OK,Moderado,1
+4090,seca,SERRA,madrugada,temporal,VAN,0,488,17,44,13,moderado,25.5,ok,Alto,2
+4091,Alto Valor,serra,manha,CHUVA,van,25,233,13,3,18,bloqueio,29.2,pendente,Baixo,0
+4092,refrigerada,Serra,MADRUGADA,chuva,VAN,21,690,16,62,14,livre,20.9,pendente,Alto,2
+4093,seca,interestadual,noite,bom,Carreta,15,468,6,43,11,livre,2.0,ok,Alto,2
+4094,Fragil,SERRA,TARDE,temporal,Carreta,25,694,5,48,1,intenso,21.2,pendente,Baixo,0
+4095,Seca,serra,madrugada,Bom,CARRETA,14,629,7,50,10,BLOQUEIO,16.3,ok,Alto,2
+4096,REFRIGERADA,litoral,,Chuva,van,12,268,13,76,3,moderado,22.7,ok,Alto,2
+4097,seca,INTERIOR,madrugada,bom,van,4,535,15,50,7,Livre,25.7,OK,Moderado,1
+4098,fragil,serra,manha,BOM,VUC,18,209,9,50,3,MODERADO,4.1,Pendente,Alto,2
+4099,SECA,INTERIOR,noite,CHUVA,Carreta,20,64,10,44,15,moderado,17.1,pendente,Alto,2
+4100,refrigerada,litoral,Tarde,bom,caminhao toco,22,86,2,45,15,LIVRE,4.6,Ok,Baixo,0
+4101,Perigosa,Litoral,madrugada,BOM,Caminhao Toco,13,556,12,61,0,livre,26.7,Ok,Baixo,0
+4102,fragil,metropolitana,manha,chuva,van,15,806,18,63,8,LIVRE,8.7,ok,Alto,2
+4103,REFRIGERADA,interior,tarde,Bom,CAMINHAO TOCO,16,657,2,15,2,Livre,8.9,OK,Baixo,0
+4104,Seca,Metropolitana,MADRUGADA,bom,vuc,10,339,9,56,5,moderado,19.0,Ok,Moderado,1
+4105,seca,serra,MANHA,chuva,vuc,12,400,1,46,8,moderado,14.1,ok,Baixo,0
+4106,PERIGOSA,Interestadual,NOITE,bom,VUC,20,788,2,25,0,livre,18.1,Ok,Moderado,1
+4107,perigosa,litoral,Manha,bom,Caminhao Toco,21,209,13,53,11,LIVRE,11.5,Ok,Moderado,1
+4108,alto valor,metropolitana,madrugada,chuva,Van,17,182,18,10,10,moderado,20.3,Pendente,Alto,2
+4109,Alto Valor,metropolitana,,Bom,van,16,378,12,76,18,intenso,27.0,ok,Moderado,1
+4110,REFRIGERADA,METROPOLITANA,Manha,Bom,van,16,670,9,42,13,livre,7.0,OK,Alto,2
+4111,refrigerada,Interestadual,manha,bom,carreta,19,112,13,42,8,moderado,7.6,ok,Moderado,1
+4112,seca,,manha,Bom,VUC,17,793,5,33,9,livre,16.5,OK,Baixo,0
+4113,PERIGOSA,metropolitana,TARDE,NEBLINA,VUC,7,863,8,23,7,livre,19.5,Ok,Alto,2
+4114,REFRIGERADA,INTERESTADUAL,tarde,chuva,carreta,13,733,12,63,9,MODERADO,23.4,Pendente,Alto,2
+4115,refrigerada,Litoral,MANHA,bom,Vuc,11,882,2,5,15,Moderado,17.2,pendente,Moderado,1
+4116,perigosa,Litoral,noite,temporal,carreta,17,614,6,78,5,intenso,2.0,ok,Moderado,1
+4117,perigosa,Interior,TARDE,chuva,carreta,0,497,1,38,5,Moderado,15.4,ok,Alto,2
+4118,seca,METROPOLITANA,MADRUGADA,Chuva,vuc,10,263,9,62,1,Moderado,5.6,Ok,Moderado,1
+4119,alto_valor,Interestadual,Madrugada,bom,Caminhao Toco,22,432,4,12,7,Moderado,26.1,Ok,Baixo,0
+4120,Fragil,interior,tarde,temporal,CAMINHAO TOCO,6,732,1,44,2,LIVRE,11.9,Ok,Moderado,1
+4121,fragil,,tarde,neblina,carreta,23,627,0,45,0,Livre,16.9,pendente,Baixo,0
+4122,Perigosa,Serra,MADRUGADA,Temporal,van,21,184,6,72,3,bloqueio,16.1,ok,Alto,2
+4123,refrigerada,SERRA,noite,neblina,carreta,6,80,2,42,6,LIVRE,16.5,Pendente,Alto,2
+4124,alto valor,litoral,manha,Bom,van,22,435,9,73,11,Moderado,11.4,ok,Moderado,1
+4125,alto valor,metropolitana,madrugada,Bom,CAMINHAO TOCO,20,571,15,71,14,bloqueio,2.2,ok,Alto,2
+4126,refrigerada,Metropolitana,NOITE,bom,caminhao_toco,23,217,9,42,4,moderado,20.5,Ok,Baixo,0
+4127,seca,interior,manha,Bom,CAMINHAO TOCO,18,318,4,9,15,LIVRE,19.0,pendente,Baixo,0
+4128,SECA,SERRA,MADRUGADA,CHUVA,VAN,19,784,17,77,17,Moderado,3.8,pendente,Alto,2
+4129,refrigerada,interestadual,,BOM,van,17,94,17,76,7,livre,14.2,Ok,Alto,2
+4130,FRAGIL,METROPOLITANA,Noite,bom,carreta,2,668,14,31,8,intenso,21.7,Pendente,Alto,2
+4131,Perigosa,Litoral,noite,chuva,van,10,252,12,20,1,INTENSO,20.7,ok,Baixo,0
+4132,alto valor,LITORAL,Noite,bom,carreta,13,475,0,20,1,Livre,12.6,Ok,Baixo,0
+4133,fragil,litoral,tarde,chuva,caminhao_toco,1,468,16,78,13,LIVRE,2.0,pendente,Alto,2
+4134,seca,Litoral,manha,chuva,Caminhao Toco,3,809,5,40,12,MODERADO,20.8,DIVERGENTE,Alto,2
+4135,PERIGOSA,METROPOLITANA,madrugada,bom,caminhao_toco,24,307,9,66,1,livre,19.3,OK,Baixo,0
+4136,PERIGOSA,METROPOLITANA,Tarde,bom,caminhao toco,9,683,9,31,0,moderado,9.8,Ok,Baixo,0
+4137,refrigerada,Interestadual,MANHA,chuva,Carreta,16,612,18,21,8,moderado,15.0,pendente,Alto,2
+4138,refrigerada,METROPOLITANA,manha,bom,caminhao toco,8,373,12,50,3,Livre,9.9,ok,Moderado,1
+4139,Perigosa,litoral,tarde,chuva,vuc,21,488,9,6,10,livre,13.7,Ok,Moderado,1
+4140,Fragil,metropolitana,manha,bom,Van,0,508,3,34,12,Moderado,10.8,ok,Alto,2
+4141,perigosa,Serra,Tarde,Chuva,caminhao toco,21,147,10,57,3,INTENSO,9.6,ok,Alto,2
+4142,,Litoral,Noite,bom,carreta,10,556,4,54,16,intenso,22.0,divergente,Alto,2
+4143,Refrigerada,litoral,NOITE,Chuva,caminhao_toco,21,762,10,24,16,MODERADO,22.2,ok,Alto,2
+4144,ALTO VALOR,Serra,,bom,Caminhao Toco,8,728,15,66,15,INTENSO,7.5,Ok,Alto,2
+4145,SECA,METROPOLITANA,madrugada,Bom,Vuc,4,767,14,49,11,MODERADO,14.7,ok,Alto,2
+4146,alto valor,Metropolitana,TARDE,bom,CAMINHAO TOCO,11,267,11,28,13,livre,26.9,OK,Moderado,1
+4147,Refrigerada,litoral,Manha,Chuva,caminhao toco,24,66,6,19,11,LIVRE,17.6,Ok,Baixo,0
+4148,Refrigerada,INTERIOR,madrugada,bom,CARRETA,13,751,8,46,9,moderado,3.5,ok,Alto,2
+4149,PERIGOSA,litoral,TARDE,BOM,van,4,707,8,6,5,MODERADO,5.9,OK,Alto,2
+4150,fragil,Metropolitana,noite,neblina,caminhao toco,21,383,3,13,5,intenso,8.5,ok,Moderado,1
+4151,Perigosa,litoral,noite,chuva,Vuc,22,146,14,56,15,Intenso,12.1,divergente,Alto,2
+4152,refrigerada,SERRA,tarde,CHUVA,VUC,6,630,13,77,5,moderado,31.7,ok,Alto,2
+4153,FRAGIL,interior,noite,neblina,Carreta,25,399,10,30,15,bloqueio,23.7,ok,Alto,2
+4154,alto valor,interestadual,tarde,BOM,carreta,18,378,1,63,6,Livre,18.9,ok,Moderado,1
+4155,fragil,interestadual,noite,BOM,vuc,11,629,0,70,4,moderado,6.5,ok,Baixo,0
+4156,alto_valor,Serra,MANHA,Temporal,van,8,363,5,34,10,MODERADO,2.0,Pendente,Alto,2
+4157,Perigosa,interestadual,MANHA,Bom,vuc,16,559,1,58,0,livre,8.1,Divergente,Moderado,1
+4158,Seca,interior,Manha,Bom,carreta,22,808,15,44,10,Moderado,11.0,OK,Baixo,0
+4159,refrigerada,Interior,madrugada,bom,Caminhao Toco,5,521,13,46,3,moderado,7.4,Ok,Alto,2
+4160,FRAGIL,Metropolitana,noite,TEMPORAL,VUC,8,686,6,40,6,Livre,24.9,Pendente,Alto,2
+4161,PERIGOSA,litoral,MANHA,Neblina,van,13,476,4,57,9,LIVRE,2.0,OK,Alto,2
+4162,SECA,,Tarde,BOM,vuc,23,280,11,79,16,Intenso,32.3,ok,Moderado,1
+4163,perigosa,interestadual,tarde,bom,VAN,11,411,18,25,13,intenso,13.8,Pendente,Moderado,1
+4164,Perigosa,metropolitana,Tarde,bom,carreta,4,881,7,3,0,Bloqueio,7.1,divergente,Alto,2
+4165,fragil,serra,,bom,Van,15,838,17,30,13,intenso,11.6,ok,Alto,2
+4166,perigosa,LITORAL,Tarde,BOM,caminhao_toco,8,639,14,59,0,Moderado,12.8,divergente,Alto,2
+4167,REFRIGERADA,serra,MANHA,neblina,CAMINHAO TOCO,21,507,9,39,6,INTENSO,2.0,ok,Alto,2
+4168,SECA,Litoral,madrugada,Chuva,caminhao toco,8,391,16,58,13,INTENSO,17.3,Pendente,Alto,2
+4169,refrigerada,metropolitana,noite,bom,carreta,8,710,18,25,2,Livre,17.2,ok,Moderado,1
+4170,Seca,Serra,manha,BOM,VUC,22,287,16,36,11,MODERADO,2.0,ok,Alto,2
+4171,,LITORAL,MADRUGADA,Bom,VUC,12,710,9,50,14,MODERADO,22.8,PENDENTE,Alto,2
+4172,perigosa,litoral,MADRUGADA,Neblina,van,16,695,10,20,18,Moderado,7.4,OK,Alto,2
+4173,Alto Valor,interior,MADRUGADA,neblina,CARRETA,4,178,0,58,2,moderado,16.8,PENDENTE,Alto,2
+4174,fragil,metropolitana,manha,bom,carreta,13,215,18,7,7,livre,22.4,ok,Moderado,1
+4175,Seca,Metropolitana,noite,CHUVA,carreta,10,359,16,66,10,Livre,27.7,ok,Alto,2
+4176,fragil,interior,Madrugada,Chuva,CAMINHAO TOCO,16,224,10,12,14,LIVRE,29.9,PENDENTE,Moderado,1
+4177,refrigerada,interior,NOITE,chuva,Carreta,20,554,4,44,12,MODERADO,9.7,Ok,Moderado,1
+4178,PERIGOSA,serra,TARDE,CHUVA,carreta,17,298,4,58,16,intenso,23.7,ok,Alto,2
+4179,REFRIGERADA,serra,,chuva,van,10,884,4,4,6,Moderado,2.3,divergente,Moderado,1
+4180,alto valor,metropolitana,noite,Temporal,carreta,23,285,13,26,4,livre,21.8,Ok,Moderado,1
+4181,Refrigerada,interior,Madrugada,bom,vuc,8,22,7,9,15,moderado,15.8,Ok,Alto,2
+4182,ALTO VALOR,litoral,tarde,Chuva,Caminhao Toco,0,786,6,34,5,livre,2.0,Ok,Alto,2
+4183,refrigerada,METROPOLITANA,MANHA,temporal,VAN,17,186,7,45,7,MODERADO,12.5,Ok,Alto,2
+4184,fragil,LITORAL,MADRUGADA,BOM,carreta,7,353,10,42,17,Livre,19.9,ok,Moderado,1
+4185,alto valor,interior,tarde,CHUVA,vuc,4,78,11,10,3,MODERADO,11.1,Ok,Moderado,1
+4186,alto_valor,interior,NOITE,Chuva,carreta,18,79,4,80,1,Livre,17.2,Pendente,Moderado,1
+4187,Perigosa,metropolitana,noite,chuva,Van,21,199,5,7,12,Intenso,31.6,ok,Moderado,1
+4188,perigosa,litoral,TARDE,bom,caminhao toco,23,804,18,56,18,LIVRE,17.8,PENDENTE,Alto,2
+4189,alto valor,Interior,noite,bom,van,14,566,10,64,3,intenso,16.5,ok,Alto,2
+4190,,serra,Tarde,CHUVA,vuc,13,668,15,60,10,livre,12.4,Pendente,Alto,2
+4191,fragil,Serra,,BOM,caminhao toco,25,786,13,70,9,Intenso,21.5,ok,Alto,2
+4192,,LITORAL,Madrugada,BOM,van,3,814,15,53,18,intenso,10.6,ok,Alto,2
+4193,Refrigerada,serra,Noite,Bom,Carreta,20,151,2,4,18,INTENSO,7.3,Ok,Moderado,1
+4194,refrigerada,serra,TARDE,bom,carreta,9,155,13,42,6,moderado,24.4,ok,Alto,2
+4195,SECA,interestadual,Tarde,bom,VUC,6,628,4,24,11,LIVRE,17.9,Divergente,Moderado,1
+4196,REFRIGERADA,interestadual,Manha,Neblina,CARRETA,21,309,15,54,14,MODERADO,13.3,OK,Alto,2
+4197,perigosa,Interestadual,noite,Chuva,Vuc,0,704,18,42,6,moderado,12.4,Ok,Alto,2
+4198,PERIGOSA,interior,MADRUGADA,chuva,Carreta,4,223,4,44,14,MODERADO,13.5,pendente,Alto,2
+4199,REFRIGERADA,INTERIOR,noite,CHUVA,CARRETA,11,110,9,79,12,moderado,9.3,Ok,Alto,2
+4200,fragil,interestadual,Noite,Temporal,vuc,20,700,11,13,16,moderado,24.7,pendente,Alto,2
+4201,seca,INTERESTADUAL,TARDE,bom,van,8,488,13,77,2,moderado,11.0,pendente,Alto,2
+4202,refrigerada,METROPOLITANA,manha,bom,Van,0,14,4,33,18,moderado,17.7,ok,Alto,2
+4203,seca,interior,madrugada,BOM,VUC,13,503,5,7,3,Livre,16.7,OK,Baixo,0
+4204,alto valor,Metropolitana,Manha,chuva,Van,24,774,2,62,12,moderado,24.5,OK,Moderado,1
+4205,seca,litoral,manha,Bom,carreta,3,484,1,73,14,livre,2.7,ok,Alto,2
+4206,alto_valor,metropolitana,tarde,Bom,van,3,397,0,6,11,LIVRE,24.4,OK,Baixo,0
+4207,Refrigerada,litoral,tarde,chuva,VAN,3,109,13,62,18,INTENSO,2.0,ok,Alto,2
+4208,Seca,metropolitana,MADRUGADA,Bom,van,14,821,17,55,4,LIVRE,14.9,OK,Moderado,1
+4209,refrigerada,metropolitana,Tarde,bom,caminhao_toco,10,221,0,39,0,Livre,13.7,ok,Baixo,0
+4210,PERIGOSA,litoral,noite,bom,caminhao_toco,9,430,15,60,1,MODERADO,15.0,OK,Alto,2
+4211,fragil,,manha,bom,vuc,0,94,15,23,14,livre,23.3,pendente,Alto,2
+4212,Seca,litoral,manha,Bom,vuc,0,445,6,52,17,LIVRE,30.3,Ok,Moderado,1
+4213,Seca,Metropolitana,MADRUGADA,CHUVA,CAMINHAO TOCO,2,744,2,61,1,intenso,17.2,ok,Alto,2
+4214,Refrigerada,LITORAL,MANHA,BOM,VAN,21,90,7,72,16,LIVRE,16.1,OK,Moderado,1
+4215,Seca,interestadual,NOITE,BOM,carreta,1,589,4,15,14,intenso,16.0,ok,Alto,2
+4216,refrigerada,Interestadual,MANHA,bom,Caminhao Toco,16,174,14,61,4,BLOQUEIO,11.7,ok,Alto,2
+4217,perigosa,INTERIOR,TARDE,bom,Caminhao Toco,20,24,5,35,0,MODERADO,18.7,Pendente,Baixo,0
+4218,ALTO VALOR,LITORAL,NOITE,bom,carreta,10,748,12,47,4,LIVRE,11.3,ok,Moderado,1
+4219,fragil,interior,Tarde,temporal,van,1,880,3,55,13,Intenso,3.5,OK,Alto,2
+4220,Refrigerada,Litoral,,Bom,carreta,16,577,13,26,6,Livre,17.0,Ok,Moderado,1
+4221,Refrigerada,metropolitana,Manha,BOM,caminhao toco,9,589,10,64,9,livre,22.3,Ok,Moderado,1
+4222,SECA,interior,Manha,BOM,carreta,19,185,8,52,9,Livre,18.7,ok,Baixo,0
+4223,alto_valor,interestadual,Madrugada,BOM,van,1,483,10,18,8,moderado,23.7,pendente,Alto,2
+4224,FRAGIL,serra,Tarde,bom,vuc,16,101,4,35,12,bloqueio,31.2,Ok,Alto,2
+4225,perigosa,metropolitana,madrugada,BOM,carreta,25,893,13,34,14,LIVRE,11.8,Ok,Baixo,0
+4226,seca,serra,Manha,temporal,caminhao toco,0,112,3,24,10,MODERADO,26.9,ok,Alto,2
+4227,alto valor,Interestadual,madrugada,CHUVA,VUC,5,69,17,53,2,MODERADO,14.2,OK,Alto,2
+4228,alto valor,litoral,TARDE,bom,Van,8,866,8,20,8,Moderado,5.1,ok,Alto,2
+4229,alto_valor,Litoral,Noite,BOM,CAMINHAO TOCO,6,779,15,80,16,MODERADO,21.2,ok,Alto,2
+4230,Perigosa,serra,madrugada,bom,Caminhao Toco,11,608,6,80,8,MODERADO,12.7,ok,Alto,2
+4231,REFRIGERADA,INTERESTADUAL,noite,CHUVA,Carreta,13,741,0,56,6,moderado,4.2,divergente,Alto,2
+4232,Seca,Metropolitana,manha,Bom,vuc,12,326,9,16,16,Moderado,27.9,OK,Moderado,1
+4233,FRAGIL,Interior,Noite,BOM,caminhao toco,14,790,18,45,1,MODERADO,16.0,Ok,Alto,2
+4234,Alto Valor,litoral,tarde,BOM,vuc,23,572,9,56,14,Livre,18.1,OK,Moderado,1
+4235,Fragil,Interior,tarde,CHUVA,carreta,18,585,1,21,1,moderado,2.0,Ok,Alto,2
+4236,SECA,litoral,Manha,neblina,Caminhao Toco,10,489,10,31,17,LIVRE,7.2,ok,Alto,2
+4237,,interior,MADRUGADA,CHUVA,van,4,30,12,34,6,LIVRE,24.6,ok,Moderado,1
+4238,alto valor,interior,madrugada,temporal,Vuc,1,301,3,11,15,Moderado,28.3,Ok,Alto,2
+4239,seca,interestadual,noite,bom,carreta,0,653,6,14,7,LIVRE,22.5,OK,Moderado,1
+4240,perigosa,Serra,madrugada,Chuva,Carreta,24,475,12,42,11,livre,9.8,Ok,Alto,2
+4241,seca,metropolitana,manha,Bom,vuc,7,850,1,71,4,Moderado,19.8,Ok,Moderado,1
+4242,fragil,Metropolitana,Madrugada,BOM,CARRETA,25,822,13,4,12,livre,2.2,ok,Alto,2
+4243,perigosa,LITORAL,Tarde,CHUVA,caminhao toco,18,472,7,9,5,Moderado,18.7,ok,Moderado,1
+4244,seca,Interior,Tarde,chuva,CAMINHAO TOCO,14,794,3,23,11,Moderado,4.5,ok,Alto,2
+4245,alto_valor,Litoral,noite,Temporal,carreta,9,450,8,44,4,Moderado,11.2,ok,Moderado,1
+4246,alto_valor,serra,Madrugada,BOM,CAMINHAO TOCO,25,78,16,78,15,livre,14.8,pendente,Alto,2
+4247,PERIGOSA,SERRA,tarde,CHUVA,caminhao toco,16,722,0,10,9,Intenso,3.2,PENDENTE,Alto,2
+4248,seca,INTERIOR,Manha,Bom,vuc,15,609,4,14,12,moderado,19.6,ok,Baixo,0
+4249,alto_valor,,Madrugada,CHUVA,caminhao_toco,21,61,13,53,16,Intenso,9.1,Divergente,Alto,2
+4250,Perigosa,Serra,Manha,temporal,CARRETA,9,52,18,33,13,moderado,19.4,ok,Alto,2
+4251,REFRIGERADA,interior,noite,bom,vuc,11,84,16,22,11,LIVRE,11.6,OK,Moderado,1
+4252,,interestadual,Madrugada,chuva,CAMINHAO TOCO,16,650,13,28,2,moderado,2.0,ok,Alto,2
+4253,fragil,interestadual,MANHA,BOM,vuc,4,502,9,54,18,livre,6.0,divergente,Alto,2
+4254,Alto Valor,INTERESTADUAL,MADRUGADA,bom,Van,11,239,12,3,13,INTENSO,15.2,OK,Alto,2
+4255,fragil,serra,noite,Bom,caminhao toco,9,16,1,30,5,INTENSO,9.2,Ok,Moderado,1
+4256,perigosa,INTERIOR,Noite,BOM,vuc,2,126,17,68,4,intenso,19.9,Pendente,Alto,2
+4257,REFRIGERADA,metropolitana,MANHA,Bom,VUC,15,822,0,29,12,moderado,14.5,ok,Moderado,1
+4258,refrigerada,interior,MADRUGADA,Neblina,caminhao toco,0,205,6,65,1,Moderado,11.6,ok,Alto,2
+4259,Seca,interior,tarde,chuva,Caminhao Toco,22,345,13,60,3,LIVRE,2.4,OK,Alto,2
+4260,alto valor,,madrugada,Chuva,vuc,10,163,9,40,17,Moderado,6.5,PENDENTE,Alto,2
+4261,perigosa,serra,madrugada,BOM,van,13,885,11,59,13,Livre,8.3,Pendente,Alto,2
+4262,ALTO VALOR,metropolitana,tarde,CHUVA,Caminhao Toco,21,880,8,43,14,Moderado,2.0,ok,Alto,2
+4263,Seca,interestadual,MANHA,chuva,caminhao_toco,16,200,4,29,18,Intenso,15.8,pendente,Alto,2
+4264,refrigerada,serra,manha,bom,van,7,427,1,70,15,moderado,2.0,ok,Alto,2
+4265,refrigerada,METROPOLITANA,Madrugada,BOM,CARRETA,5,25,6,59,7,moderado,8.3,OK,Moderado,1
+4266,seca,interestadual,manha,BOM,Caminhao Toco,6,611,13,65,15,moderado,20.1,Ok,Alto,2
+4267,Fragil,serra,madrugada,chuva,vuc,11,537,16,57,17,MODERADO,15.3,OK,Alto,2
+4268,REFRIGERADA,litoral,noite,neblina,van,16,60,9,4,2,moderado,15.5,ok,Moderado,1
+4269,perigosa,interior,Noite,bom,carreta,20,324,15,39,7,intenso,6.2,Pendente,Alto,2
+4270,Alto Valor,serra,madrugada,bom,vuc,0,366,9,19,17,livre,6.4,Ok,Alto,2
+4271,alto valor,litoral,MANHA,CHUVA,VUC,5,329,18,60,18,MODERADO,5.1,OK,Alto,2
+4272,seca,SERRA,Tarde,Temporal,caminhao toco,6,807,9,5,6,intenso,2.0,pendente,Alto,2
+4273,alto valor,interior,madrugada,BOM,vuc,14,730,0,26,12,Moderado,8.2,Pendente,Moderado,1
+4274,ALTO VALOR,metropolitana,,bom,vuc,15,529,13,10,10,intenso,5.9,ok,Baixo,0
+4275,REFRIGERADA,INTERESTADUAL,MADRUGADA,BOM,carreta,19,778,5,33,0,livre,17.3,Ok,Baixo,0
+4276,Alto Valor,Serra,tarde,BOM,Caminhao Toco,6,422,9,76,13,intenso,7.9,Ok,Alto,2
+4277,Perigosa,litoral,noite,chuva,Vuc,23,437,18,9,3,BLOQUEIO,14.9,OK,Alto,2
+4278,refrigerada,interior,noite,bom,Carreta,15,45,11,10,13,MODERADO,14.1,Pendente,Moderado,1
+4279,seca,interior,madrugada,Bom,Carreta,9,772,11,51,6,livre,2.0,Divergente,Alto,2
+4280,fragil,serra,Manha,bom,CAMINHAO TOCO,23,489,16,20,12,intenso,17.6,PENDENTE,Alto,2
+4281,seca,INTERESTADUAL,madrugada,chuva,Carreta,23,264,15,56,5,Moderado,23.4,OK,Alto,2
+4282,alto valor,serra,tarde,bom,VAN,3,823,4,25,18,moderado,17.3,Pendente,Alto,2
+4283,Refrigerada,interestadual,noite,Temporal,van,10,384,8,11,17,intenso,13.0,ok,Alto,2
+4284,FRAGIL,Serra,TARDE,bom,VUC,6,342,9,4,9,MODERADO,24.5,ok,Moderado,1
+4285,Seca,INTERIOR,TARDE,chuva,caminhao toco,17,425,17,43,12,livre,12.9,ok,Alto,2
+4286,Alto Valor,INTERIOR,noite,bom,VUC,20,304,12,62,6,moderado,11.5,PENDENTE,Alto,2
+4287,refrigerada,INTERESTADUAL,manha,Bom,vuc,19,58,16,39,15,moderado,16.0,ok,Alto,2
+4288,Seca,METROPOLITANA,MANHA,bom,vuc,24,155,16,38,11,Intenso,17.6,ok,Moderado,1
+4289,seca,Metropolitana,NOITE,bom,van,24,432,1,10,5,LIVRE,8.2,Pendente,Baixo,0
+4290,Alto Valor,Litoral,TARDE,bom,van,4,327,8,12,0,intenso,4.3,PENDENTE,Alto,2
+4291,fragil,METROPOLITANA,tarde,temporal,caminhao_toco,16,593,6,47,8,LIVRE,19.6,ok,Moderado,1
+4292,alto valor,,noite,BOM,vuc,11,662,0,57,13,Moderado,8.3,OK,Alto,2
+4293,alto valor,litoral,Noite,bom,van,17,719,5,40,18,Livre,16.1,pendente,Moderado,1
+4294,seca,serra,Madrugada,bom,van,19,448,5,45,1,Bloqueio,22.0,ok,Moderado,1
+4295,Seca,Interior,tarde,bom,VUC,4,815,7,74,7,MODERADO,3.1,Ok,Baixo,0
+4296,fragil,interior,noite,Bom,caminhao_toco,7,34,16,55,8,Intenso,16.8,ok,Alto,2
+4297,fragil,interestadual,madrugada,CHUVA,Caminhao Toco,3,578,4,30,14,Moderado,8.1,Pendente,Moderado,1
+4298,Perigosa,INTERESTADUAL,Tarde,CHUVA,van,8,882,0,6,6,MODERADO,12.1,Ok,Alto,2
+4299,fragil,interestadual,madrugada,bom,VAN,12,755,1,40,15,moderado,6.7,ok,Alto,2
+4300,FRAGIL,Interior,noite,BOM,VUC,3,419,0,20,12,Moderado,4.2,pendente,Alto,2
+4301,REFRIGERADA,METROPOLITANA,Madrugada,bom,carreta,4,275,17,11,7,moderado,6.1,ok,Alto,2
+4302,REFRIGERADA,interestadual,Noite,bom,caminhao_toco,12,50,16,71,11,livre,18.1,Ok,Baixo,0
+4303,ALTO VALOR,INTERESTADUAL,madrugada,Temporal,Caminhao Toco,23,509,6,60,14,MODERADO,24.0,Ok,Alto,2
+4304,alto_valor,serra,madrugada,Bom,carreta,21,213,8,5,10,LIVRE,2.0,Divergente,Alto,2
+4305,PERIGOSA,interestadual,NOITE,temporal,VAN,5,832,3,67,16,Moderado,17.3,PENDENTE,Alto,2
+4306,REFRIGERADA,interior,madrugada,bom,van,10,458,17,56,14,livre,17.5,OK,Alto,2
+4307,Alto Valor,Interestadual,noite,TEMPORAL,vuc,18,73,12,6,16,livre,12.4,Divergente,Alto,2
+4308,Refrigerada,Serra,madrugada,bom,caminhao_toco,15,30,15,18,13,Moderado,14.1,ok,Moderado,1
+4309,PERIGOSA,litoral,MADRUGADA,bom,vuc,1,752,13,42,1,Intenso,2.0,Divergente,Baixo,0
+4310,refrigerada,SERRA,TARDE,Chuva,Caminhao Toco,18,850,4,50,3,BLOQUEIO,17.3,Pendente,Alto,2
+4311,alto_valor,SERRA,TARDE,NEBLINA,carreta,22,338,6,78,4,Intenso,3.0,pendente,Alto,2
+4312,PERIGOSA,METROPOLITANA,Manha,bom,VUC,5,366,12,10,1,moderado,12.6,OK,Moderado,1
+4313,seca,interior,Madrugada,chuva,carreta,23,341,0,55,9,LIVRE,19.2,OK,Baixo,0
+4314,perigosa,serra,Tarde,Neblina,VUC,4,763,11,42,7,Intenso,21.7,OK,Alto,2
+4315,REFRIGERADA,,Madrugada,Bom,caminhao_toco,16,169,1,29,13,moderado,11.6,OK,Baixo,0
+4316,seca,Interior,noite,bom,Carreta,4,819,1,58,12,livre,6.4,pendente,Alto,2
+4317,perigosa,Interestadual,noite,bom,vuc,16,771,13,12,14,Moderado,17.1,DIVERGENTE,Alto,2
+4318,Refrigerada,interior,manha,BOM,carreta,20,581,12,40,11,Intenso,10.2,Pendente,Alto,2
+4319,perigosa,Metropolitana,NOITE,neblina,Vuc,17,416,17,66,8,MODERADO,20.7,ok,Alto,2
+4320,PERIGOSA,Interior,noite,bom,VAN,21,362,2,49,2,Moderado,2.0,Ok,Alto,2
+4321,REFRIGERADA,METROPOLITANA,tarde,bom,vuc,25,896,10,70,0,Livre,15.5,PENDENTE,Moderado,1
+4322,Seca,SERRA,noite,chuva,van,25,449,10,34,4,livre,15.6,Divergente,Moderado,1
+4323,alto_valor,metropolitana,TARDE,chuva,CARRETA,8,52,17,79,8,livre,10.1,ok,Alto,2
+4324,seca,Interestadual,manha,bom,van,16,50,17,18,8,Livre,19.6,OK,Moderado,1
+4325,Refrigerada,LITORAL,,chuva,van,24,249,2,15,13,moderado,14.6,Divergente,Moderado,1
+4326,Perigosa,Serra,Madrugada,chuva,vuc,21,749,11,75,16,MODERADO,19.3,ok,Alto,2
+4327,,INTERIOR,MANHA,Bom,VAN,13,386,13,48,15,intenso,7.9,ok,Alto,2
+4328,seca,Litoral,noite,temporal,caminhao toco,21,779,12,40,3,livre,8.0,ok,Alto,2
+4329,Perigosa,INTERIOR,Noite,Temporal,CARRETA,5,431,3,30,18,moderado,18.5,ok,Alto,2
+4330,fragil,interestadual,tarde,CHUVA,CAMINHAO TOCO,7,385,8,38,4,Intenso,9.9,OK,Alto,2
+4331,alto valor,interior,tarde,BOM,Carreta,13,712,5,20,7,intenso,5.9,Divergente,Baixo,0
+4332,seca,interestadual,tarde,CHUVA,CAMINHAO TOCO,15,863,17,7,5,bloqueio,25.6,ok,Alto,2
+4333,perigosa,Interior,noite,Bom,van,24,593,9,37,14,livre,6.1,ok,Moderado,1
+4334,REFRIGERADA,Interior,TARDE,CHUVA,van,21,774,13,62,18,intenso,3.1,ok,Alto,2
+4335,SECA,METROPOLITANA,NOITE,Bom,vuc,14,874,17,25,12,moderado,2.0,Ok,Alto,2
+4336,Refrigerada,INTERIOR,Noite,bom,vuc,8,139,11,66,15,bloqueio,9.2,Ok,Alto,2
+4337,REFRIGERADA,Metropolitana,manha,neblina,Caminhao Toco,1,240,12,27,16,MODERADO,15.5,Ok,Alto,2
+4338,alto_valor,interestadual,Tarde,Bom,CAMINHAO TOCO,12,598,7,78,5,moderado,8.1,OK,Alto,2
+4339,,INTERESTADUAL,noite,bom,Carreta,25,77,16,75,16,Moderado,13.0,Ok,Alto,2
+4340,alto valor,INTERIOR,manha,BOM,Caminhao Toco,20,348,1,14,8,Intenso,4.9,OK,Moderado,1
+4341,perigosa,Interestadual,manha,CHUVA,VUC,0,53,17,18,0,intenso,16.3,PENDENTE,Baixo,0
+4342,refrigerada,litoral,manha,Bom,Caminhao Toco,18,793,1,75,12,MODERADO,3.3,ok,Alto,2
+4343,fragil,interior,Tarde,bom,CAMINHAO TOCO,18,411,13,47,4,intenso,17.8,PENDENTE,Alto,2
+4344,REFRIGERADA,LITORAL,manha,Bom,vuc,24,248,10,32,13,INTENSO,2.3,Ok,Alto,2
+4345,ALTO VALOR,serra,noite,bom,VAN,18,456,2,35,0,livre,16.7,pendente,Baixo,0
+4346,Perigosa,LITORAL,MADRUGADA,bom,carreta,21,287,15,22,2,moderado,2.0,ok,Alto,2
+4347,FRAGIL,interior,madrugada,NEBLINA,caminhao toco,10,552,14,51,15,moderado,17.4,Pendente,Alto,2
+4348,PERIGOSA,serra,noite,NEBLINA,carreta,2,195,12,14,8,INTENSO,5.2,Divergente,Moderado,1
+4349,perigosa,LITORAL,noite,BOM,van,19,864,10,53,12,moderado,6.8,ok,Alto,2
+4350,fragil,METROPOLITANA,madrugada,BOM,Carreta,25,737,1,41,16,moderado,18.2,PENDENTE,Moderado,1
+4351,refrigerada,INTERESTADUAL,noite,chuva,CARRETA,1,350,11,41,16,moderado,17.4,Ok,Alto,2
+4352,FRAGIL,Interestadual,TARDE,neblina,carreta,18,261,6,16,6,livre,21.9,ok,Moderado,1
+4353,perigosa,Interestadual,NOITE,bom,CARRETA,23,630,2,70,8,MODERADO,13.0,Ok,Moderado,1
+4354,fragil,interestadual,tarde,bom,Caminhao Toco,17,338,17,65,0,moderado,25.7,OK,Alto,2
+4355,Alto Valor,INTERESTADUAL,Madrugada,BOM,Vuc,20,427,9,65,5,Livre,2.0,Pendente,Alto,2
+4356,SECA,Serra,Tarde,temporal,Vuc,3,571,11,9,16,livre,2.0,ok,Alto,2
+4357,FRAGIL,INTERESTADUAL,MANHA,bom,CARRETA,8,267,15,58,2,Moderado,8.6,OK,Alto,2
+4358,FRAGIL,interior,tarde,bom,Carreta,13,242,6,64,18,moderado,17.6,pendente,Alto,2
+4359,Refrigerada,SERRA,noite,BOM,carreta,1,338,5,17,9,LIVRE,11.2,DIVERGENTE,Alto,2
+4360,refrigerada,INTERESTADUAL,Manha,BOM,carreta,13,394,0,76,17,MODERADO,14.1,DIVERGENTE,Alto,2
+4361,Fragil,Interior,Madrugada,CHUVA,caminhao_toco,16,773,11,49,14,MODERADO,2.0,pendente,Alto,2
+4362,Alto Valor,LITORAL,tarde,bom,CAMINHAO TOCO,7,457,5,13,4,Moderado,15.1,Ok,Moderado,1
+4363,Perigosa,interestadual,TARDE,bom,VUC,24,37,1,44,18,Intenso,20.3,Ok,Moderado,1
+4364,fragil,metropolitana,NOITE,Chuva,van,5,305,13,19,15,moderado,17.4,Ok,Alto,2
+4365,REFRIGERADA,LITORAL,Madrugada,BOM,van,5,523,5,18,12,MODERADO,16.6,divergente,Alto,2
+4366,PERIGOSA,Serra,Tarde,bom,carreta,16,750,7,58,12,Moderado,5.2,Ok,Alto,2
+4367,fragil,metropolitana,madrugada,CHUVA,Carreta,23,799,0,13,0,livre,19.5,OK,Baixo,0
+4368,ALTO VALOR,interior,Noite,Bom,vuc,21,88,11,57,15,LIVRE,20.4,ok,Moderado,1
+4369,Alto Valor,INTERESTADUAL,noite,BOM,caminhao toco,22,571,0,49,6,Moderado,20.1,pendente,Moderado,1
+4370,PERIGOSA,metropolitana,noite,BOM,Vuc,13,467,5,11,4,intenso,7.2,OK,Moderado,1
+4371,alto_valor,Interestadual,tarde,bom,VUC,3,498,7,3,13,Livre,12.5,ok,Moderado,1
+4372,Perigosa,INTERESTADUAL,manha,Bom,Vuc,10,690,13,8,12,livre,6.4,ok,Alto,2
+4373,fragil,Serra,Madrugada,TEMPORAL,vuc,1,191,10,71,16,livre,15.2,Ok,Moderado,1
+4374,Perigosa,interestadual,noite,CHUVA,CARRETA,0,164,9,17,0,moderado,14.9,ok,Alto,2
+4375,Perigosa,metropolitana,manha,bom,Caminhao Toco,2,244,9,5,8,Moderado,10.7,Divergente,Alto,2
+4376,Seca,,tarde,BOM,carreta,18,645,1,52,9,livre,8.6,PENDENTE,Moderado,1
+4377,fragil,Serra,tarde,Temporal,caminhao toco,23,107,15,7,16,Moderado,9.7,Pendente,Alto,2
+4378,ALTO VALOR,SERRA,madrugada,Chuva,van,8,373,6,78,17,Intenso,26.4,pendente,Alto,2
+4379,alto_valor,SERRA,MANHA,chuva,van,14,223,2,66,0,moderado,15.4,ok,Moderado,1
+4380,alto valor,litoral,madrugada,Chuva,vuc,3,398,8,44,8,MODERADO,21.1,ok,Alto,2
+4381,Refrigerada,SERRA,Madrugada,Chuva,carreta,5,813,18,48,15,moderado,10.5,PENDENTE,Alto,2
+4382,SECA,serra,TARDE,Chuva,van,3,442,1,38,5,Intenso,2.0,Pendente,Alto,2
+4383,Seca,Litoral,Tarde,bom,caminhao_toco,16,765,4,79,13,bloqueio,26.9,OK,Alto,2
+4384,alto valor,Metropolitana,noite,CHUVA,CARRETA,19,201,17,27,14,intenso,14.2,OK,Alto,2
+4385,Fragil,Metropolitana,NOITE,bom,caminhao toco,22,134,6,48,6,livre,22.0,OK,Baixo,0
+4386,Refrigerada,metropolitana,TARDE,Bom,van,2,870,0,76,11,Intenso,13.4,OK,Alto,2
+4387,alto valor,INTERESTADUAL,manha,bom,Caminhao Toco,5,721,0,59,5,moderado,18.2,ok,Alto,2
+4388,ALTO VALOR,INTERIOR,Madrugada,BOM,Van,13,489,5,60,7,intenso,14.6,Ok,Moderado,1
+4389,perigosa,INTERESTADUAL,MADRUGADA,Chuva,CARRETA,4,596,9,37,6,intenso,30.4,OK,Alto,2
+4390,perigosa,interestadual,noite,CHUVA,VAN,12,672,13,59,16,intenso,15.3,Ok,Alto,2
+4391,Refrigerada,litoral,manha,temporal,VUC,10,822,3,68,0,livre,19.0,ok,Moderado,1
+4392,Seca,interestadual,Tarde,bom,caminhao_toco,11,290,7,75,15,BLOQUEIO,10.6,OK,Alto,2
+4393,seca,interestadual,Madrugada,TEMPORAL,vuc,9,414,1,21,13,moderado,13.0,Ok,Alto,2
+4394,seca,interestadual,Tarde,TEMPORAL,CARRETA,25,802,7,46,1,bloqueio,18.0,OK,Alto,2
+4395,REFRIGERADA,interestadual,MANHA,bom,carreta,13,551,12,56,11,Moderado,12.9,ok,Alto,2
+4396,perigosa,interior,madrugada,Neblina,VAN,2,295,6,77,0,moderado,14.4,DIVERGENTE,Alto,2
+4397,seca,serra,manha,chuva,CAMINHAO TOCO,10,676,14,69,17,moderado,15.1,ok,Alto,2
+4398,,Interior,TARDE,Chuva,Vuc,21,703,5,44,8,livre,20.5,ok,Baixo,0
+4399,Alto Valor,INTERESTADUAL,madrugada,CHUVA,CAMINHAO TOCO,1,66,15,76,5,moderado,15.6,OK,Alto,2
+4400,fragil,litoral,noite,chuva,CAMINHAO TOCO,7,560,15,49,1,intenso,27.1,ok,Alto,2
+4401,seca,interior,noite,neblina,Van,3,833,11,56,18,LIVRE,15.1,ok,Alto,2
+4402,Seca,interestadual,TARDE,NEBLINA,vuc,13,178,5,52,1,livre,11.9,ok,Moderado,1
+4403,Perigosa,metropolitana,Noite,bom,Vuc,15,95,14,18,18,livre,9.0,ok,Moderado,1
+4404,ALTO VALOR,METROPOLITANA,manha,Temporal,caminhao toco,25,246,11,23,13,Moderado,21.6,ok,Alto,2
+4405,refrigerada,,TARDE,CHUVA,CARRETA,12,432,10,57,0,Moderado,13.9,ok,Baixo,0
+4406,FRAGIL,interestadual,MANHA,bom,van,4,738,15,66,11,MODERADO,26.0,ok,Alto,2
+4407,FRAGIL,METROPOLITANA,manha,bom,vuc,9,726,16,42,11,INTENSO,33.8,ok,Alto,2
+4408,perigosa,litoral,manha,CHUVA,VAN,10,325,10,9,17,moderado,6.2,OK,Moderado,1
+4409,seca,SERRA,manha,bom,van,14,226,17,31,2,Livre,24.5,OK,Moderado,1
+4410,ALTO VALOR,serra,Noite,neblina,carreta,18,73,10,40,4,LIVRE,16.5,Ok,Moderado,1
+4411,refrigerada,litoral,tarde,BOM,Van,15,332,9,53,13,intenso,2.0,ok,Alto,2
+4412,SECA,SERRA,Noite,bom,vuc,19,836,11,15,10,MODERADO,9.5,Divergente,Alto,2
+4413,Perigosa,litoral,noite,bom,VUC,8,602,10,4,13,livre,10.1,ok,Moderado,1
+4414,FRAGIL,serra,tarde,chuva,van,21,54,15,71,13,Bloqueio,3.2,ok,Alto,2
+4415,FRAGIL,litoral,noite,BOM,Carreta,7,388,15,34,13,livre,8.4,Ok,Alto,2
+4416,REFRIGERADA,METROPOLITANA,Madrugada,chuva,Caminhao Toco,25,585,6,63,0,livre,25.5,divergente,Moderado,1
+4417,fragil,LITORAL,manha,chuva,Carreta,2,551,8,60,4,intenso,20.6,OK,Moderado,1
+4418,seca,METROPOLITANA,noite,temporal,van,20,857,12,25,15,intenso,2.0,pendente,Alto,2
+4419,PERIGOSA,interestadual,Noite,chuva,vuc,6,255,2,26,10,Intenso,12.6,PENDENTE,Alto,2
+4420,seca,SERRA,Tarde,chuva,van,6,293,5,66,15,Bloqueio,16.0,ok,Alto,2
+4421,seca,Interestadual,noite,Bom,carreta,8,122,11,68,14,Moderado,19.0,pendente,Alto,2
+4422,SECA,interestadual,noite,bom,CARRETA,22,629,7,53,9,moderado,11.6,pendente,Alto,2
+4423,alto valor,Interior,manha,bom,Van,2,253,6,9,3,LIVRE,9.5,Pendente,Moderado,1
+4424,ALTO VALOR,litoral,Manha,bom,vuc,7,884,5,7,17,intenso,8.0,OK,Alto,2
+4425,seca,interestadual,NOITE,chuva,carreta,19,181,3,31,3,bloqueio,14.6,OK,Moderado,1
+4426,SECA,litoral,manha,chuva,van,9,284,17,74,7,intenso,8.9,PENDENTE,Alto,2
+4427,seca,Litoral,Noite,bom,caminhao toco,0,458,15,4,0,Intenso,12.7,ok,Alto,2
+4428,seca,Interestadual,MANHA,Chuva,vuc,16,337,1,20,17,MODERADO,12.3,pendente,Alto,2
+4429,FRAGIL,serra,NOITE,bom,vuc,24,24,12,55,13,livre,23.0,ok,Alto,2
+4430,Alto Valor,,madrugada,CHUVA,VAN,10,769,7,6,7,bloqueio,2.0,OK,Alto,2
+4431,seca,interior,MADRUGADA,chuva,vuc,17,602,4,9,0,LIVRE,14.8,ok,Baixo,0
+4432,fragil,Serra,,BOM,CARRETA,7,158,11,44,1,moderado,16.1,divergente,Alto,2
+4433,Seca,serra,tarde,TEMPORAL,Van,21,627,0,32,10,Moderado,2.0,Ok,Alto,2
+4434,perigosa,Litoral,Madrugada,NEBLINA,VAN,9,197,1,43,8,Intenso,32.9,ok,Alto,2
+4435,alto_valor,Interior,manha,Bom,carreta,19,761,7,7,0,MODERADO,20.9,PENDENTE,Baixo,0
+4436,Seca,Interestadual,Manha,TEMPORAL,CAMINHAO TOCO,16,271,0,9,0,bloqueio,20.5,Ok,Moderado,1
+4437,Alto Valor,SERRA,NOITE,bom,carreta,17,602,4,39,12,livre,15.7,divergente,Moderado,1
+4438,perigosa,Interestadual,Noite,chuva,Van,21,117,12,48,5,bloqueio,10.8,ok,Alto,2
+4439,FRAGIL,metropolitana,madrugada,temporal,van,20,451,8,64,15,intenso,7.0,ok,Alto,2
+4440,Seca,,madrugada,Bom,Van,12,110,13,68,8,livre,19.7,ok,Moderado,1
+4441,REFRIGERADA,Interestadual,manha,Temporal,Vuc,8,771,8,66,5,Intenso,10.9,ok,Alto,2
+4442,seca,INTERESTADUAL,noite,BOM,CAMINHAO TOCO,25,601,4,40,17,INTENSO,13.2,OK,Moderado,1
+4443,FRAGIL,interestadual,MADRUGADA,neblina,CARRETA,8,885,4,47,3,Moderado,2.0,OK,Alto,2
+4444,perigosa,Serra,madrugada,bom,CARRETA,2,610,3,79,6,INTENSO,17.8,OK,Alto,2
+4445,SECA,INTERESTADUAL,noite,Bom,Carreta,20,391,13,30,18,LIVRE,11.0,OK,Baixo,0
+4446,perigosa,Metropolitana,NOITE,Bom,carreta,1,146,11,5,2,Intenso,2.0,OK,Alto,2
+4447,REFRIGERADA,serra,noite,Neblina,Caminhao Toco,11,352,10,63,12,intenso,29.8,ok,Alto,2
+4448,FRAGIL,metropolitana,Noite,neblina,VAN,23,489,4,70,4,MODERADO,3.7,ok,Alto,2
+4449,refrigerada,Serra,madrugada,chuva,VAN,14,453,9,36,17,INTENSO,15.6,ok,Alto,2
+4450,PERIGOSA,Litoral,tarde,BOM,carreta,8,510,3,56,9,Moderado,11.3,ok,Alto,2
+4451,fragil,metropolitana,manha,bom,van,16,71,15,68,4,Livre,12.9,ok,Moderado,1
+4452,Refrigerada,interior,madrugada,bom,Vuc,22,187,8,39,3,INTENSO,10.7,Ok,Moderado,1
+4453,seca,interior,manha,neblina,vuc,3,277,13,48,18,moderado,12.9,Divergente,Alto,2
+4454,Alto Valor,serra,Madrugada,CHUVA,caminhao toco,9,854,6,74,6,LIVRE,12.6,OK,Alto,2
+4455,refrigerada,litoral,NOITE,bom,Vuc,5,467,15,20,2,livre,6.6,Divergente,Alto,2
+4456,FRAGIL,interior,Tarde,bom,vuc,20,320,16,34,14,LIVRE,26.3,PENDENTE,Alto,2
+4457,refrigerada,INTERESTADUAL,MADRUGADA,Bom,carreta,19,93,1,40,0,Intenso,29.6,ok,Baixo,0
+4458,Fragil,serra,tarde,BOM,van,8,87,0,61,3,livre,10.1,OK,Baixo,0
+4459,fragil,serra,manha,Bom,Carreta,0,88,18,29,11,Livre,12.2,OK,Alto,2
+4460,Perigosa,INTERIOR,manha,CHUVA,carreta,22,741,2,62,8,livre,10.8,ok,Moderado,1
+4461,seca,SERRA,tarde,bom,vuc,20,682,1,13,0,intenso,12.6,Ok,Baixo,0
+4462,seca,Metropolitana,madrugada,Bom,CARRETA,18,444,12,9,5,livre,20.0,pendente,Baixo,0
+4463,ALTO VALOR,metropolitana,manha,NEBLINA,CAMINHAO TOCO,23,256,2,17,18,livre,10.5,Pendente,Moderado,1
+4464,PERIGOSA,Serra,madrugada,BOM,Caminhao Toco,10,393,4,43,15,LIVRE,5.0,ok,Baixo,0
+4465,perigosa,LITORAL,noite,Temporal,vuc,25,126,9,74,17,moderado,26.3,OK,Alto,2
+4466,Fragil,litoral,Madrugada,bom,VUC,12,878,10,8,8,MODERADO,13.1,pendente,Alto,2
+4467,Alto Valor,INTERESTADUAL,manha,Chuva,van,7,456,16,56,5,Livre,20.6,pendente,Moderado,1
+4468,Perigosa,INTERESTADUAL,manha,bom,VAN,17,88,14,4,1,MODERADO,11.1,OK,Moderado,1
+4469,Seca,metropolitana,noite,bom,CARRETA,0,823,15,58,0,INTENSO,15.4,Ok,Alto,2
+4470,refrigerada,interestadual,noite,Neblina,caminhao_toco,20,446,15,64,1,Moderado,5.5,ok,Alto,2
+4471,Seca,interestadual,tarde,bom,vuc,11,645,15,71,7,Moderado,17.8,Ok,Moderado,1
+4472,fragil,serra,Madrugada,CHUVA,van,5,358,12,19,1,livre,5.9,OK,Alto,2
+4473,REFRIGERADA,metropolitana,MADRUGADA,CHUVA,carreta,10,641,11,16,10,LIVRE,12.3,Pendente,Alto,2
+4474,Alto Valor,serra,tarde,BOM,Van,12,533,15,27,4,livre,18.1,OK,Moderado,1
+4475,alto_valor,SERRA,TARDE,Temporal,Carreta,17,212,9,18,1,Intenso,3.7,pendente,Alto,2
+4476,,INTERIOR,Manha,chuva,CAMINHAO TOCO,25,328,13,3,17,Moderado,2.0,ok,Moderado,1
+4477,fragil,LITORAL,madrugada,temporal,VAN,23,575,7,10,8,MODERADO,4.1,Divergente,Alto,2
+4478,fragil,Metropolitana,tarde,BOM,Van,1,882,3,72,10,livre,20.2,OK,Alto,2
+4479,Refrigerada,interestadual,Tarde,Bom,van,7,196,0,50,4,moderado,10.4,ok,Moderado,1
+4480,fragil,Interior,,bom,Van,15,696,11,4,11,intenso,30.5,Ok,Moderado,1
+4481,seca,interior,manha,NEBLINA,VAN,1,289,11,11,10,moderado,29.9,OK,Alto,2
+4482,alto valor,INTERESTADUAL,noite,BOM,carreta,18,162,11,25,6,intenso,7.8,Ok,Moderado,1
+4483,SECA,Interior,madrugada,BOM,Caminhao Toco,10,556,2,75,7,moderado,9.3,OK,Moderado,1
+4484,Fragil,interior,Manha,CHUVA,caminhao toco,25,294,11,56,17,moderado,14.5,OK,Alto,2
+4485,alto valor,interestadual,madrugada,temporal,VUC,1,139,6,4,8,livre,6.4,ok,Baixo,0
+4486,,METROPOLITANA,tarde,bom,CAMINHAO TOCO,7,801,17,58,12,Livre,7.9,PENDENTE,Alto,2
+4487,alto valor,interestadual,madrugada,neblina,VUC,6,505,6,70,1,moderado,16.9,ok,Alto,2
+4488,ALTO VALOR,interestadual,TARDE,BOM,carreta,11,109,16,53,4,livre,22.2,OK,Moderado,1
+4489,alto_valor,Interestadual,madrugada,Bom,carreta,25,524,16,11,5,Intenso,20.3,PENDENTE,Alto,2
+4490,fragil,interestadual,Manha,bom,Van,5,654,9,15,14,Moderado,22.6,Ok,Moderado,1
+4491,ALTO VALOR,serra,MANHA,neblina,caminhao toco,6,269,13,43,17,intenso,13.6,ok,Alto,2
+4492,seca,interestadual,MANHA,bom,Carreta,1,335,18,63,9,intenso,14.3,OK,Alto,2
+4493,seca,interior,MADRUGADA,chuva,carreta,2,349,10,65,17,Livre,15.7,divergente,Alto,2
+4494,SECA,serra,noite,Bom,VUC,8,747,8,34,6,LIVRE,18.8,OK,Moderado,1
+4495,Refrigerada,METROPOLITANA,NOITE,temporal,carreta,12,267,0,17,10,MODERADO,5.9,Pendente,Alto,2
+4496,perigosa,LITORAL,tarde,bom,CAMINHAO TOCO,8,350,17,57,12,MODERADO,3.5,Ok,Moderado,1
+4497,seca,serra,manha,bom,CAMINHAO TOCO,14,742,7,74,13,livre,17.1,ok,Moderado,1
+4498,fragil,Litoral,madrugada,CHUVA,carreta,13,96,1,32,11,Livre,6.4,ok,Moderado,1
+4499,Perigosa,INTERIOR,madrugada,BOM,caminhao_toco,1,755,2,22,13,Livre,19.4,ok,Moderado,1
+4500,alto_valor,METROPOLITANA,Manha,BOM,van,21,615,10,42,10,MODERADO,31.5,Ok,Moderado,1
+4501,refrigerada,metropolitana,noite,BOM,VUC,18,526,14,28,1,Livre,7.4,OK,Moderado,1
+4502,Alto Valor,metropolitana,,CHUVA,Van,12,777,2,18,15,moderado,23.9,ok,Alto,2
+4503,Perigosa,SERRA,NOITE,Bom,caminhao_toco,4,449,11,10,10,intenso,20.6,OK,Alto,2
+4504,Seca,interior,noite,Chuva,caminhao_toco,17,558,15,46,11,Livre,2.0,Pendente,Alto,2
+4505,refrigerada,INTERESTADUAL,TARDE,Chuva,Van,8,754,7,5,7,Intenso,3.9,ok,Alto,2
+4506,refrigerada,Interior,NOITE,Bom,CARRETA,15,717,9,9,9,moderado,31.1,divergente,Moderado,1
+4507,fragil,metropolitana,manha,BOM,Van,14,580,9,40,5,livre,13.7,ok,Moderado,1
+4508,REFRIGERADA,interestadual,Tarde,Bom,caminhao toco,24,59,5,39,16,Bloqueio,13.6,Ok,Moderado,1
+4509,PERIGOSA,litoral,manha,chuva,Vuc,8,65,14,6,16,Livre,13.7,pendente,Alto,2
+4510,fragil,SERRA,Noite,temporal,van,22,753,3,22,16,intenso,19.9,Ok,Alto,2
+4511,FRAGIL,litoral,Madrugada,neblina,VUC,14,61,15,10,11,intenso,23.8,OK,Alto,2
+4512,refrigerada,Interior,MADRUGADA,bom,CAMINHAO TOCO,6,141,13,45,14,moderado,25.5,PENDENTE,Alto,2
+4513,alto_valor,Interestadual,Madrugada,Bom,Caminhao Toco,6,643,18,58,6,livre,30.5,divergente,Alto,2
+4514,Alto Valor,litoral,MADRUGADA,Neblina,VUC,4,768,0,15,13,MODERADO,16.4,ok,Alto,2
+4515,FRAGIL,Litoral,TARDE,bom,VUC,18,800,7,12,6,livre,7.0,OK,Moderado,1
+4516,PERIGOSA,litoral,manha,Bom,van,5,518,16,57,9,intenso,6.9,Pendente,Alto,2
+4517,refrigerada,interestadual,MANHA,temporal,CARRETA,0,346,6,66,12,Livre,2.3,OK,Alto,2
+4518,REFRIGERADA,Interior,MADRUGADA,temporal,carreta,23,364,5,36,6,Livre,9.8,Ok,Moderado,1
+4519,fragil,Interestadual,noite,chuva,VAN,21,284,10,76,12,MODERADO,13.0,ok,Alto,2
+4520,fragil,serra,tarde,CHUVA,CARRETA,14,68,10,17,17,moderado,15.9,ok,Alto,2
+4521,perigosa,litoral,Manha,bom,Caminhao Toco,2,642,13,54,14,moderado,16.9,Divergente,Alto,2
+4522,SECA,Metropolitana,MANHA,neblina,carreta,12,719,9,62,11,MODERADO,4.0,OK,Alto,2
+4523,FRAGIL,metropolitana,manha,Bom,CARRETA,25,778,4,33,7,moderado,19.6,OK,Baixo,0
+4524,seca,SERRA,noite,bom,carreta,0,337,6,40,5,LIVRE,13.9,pendente,Moderado,1
+4525,Fragil,metropolitana,madrugada,BOM,VAN,19,63,7,58,14,MODERADO,14.0,OK,Moderado,1
+4526,refrigerada,metropolitana,noite,BOM,Van,21,57,17,62,8,MODERADO,2.8,OK,Alto,2
+4527,ALTO VALOR,Interestadual,tarde,bom,vuc,16,766,12,71,13,moderado,4.0,OK,Alto,2
+4528,seca,Litoral,NOITE,BOM,caminhao_toco,3,839,6,30,12,Moderado,9.6,ok,Alto,2
+4529,alto_valor,Interior,tarde,neblina,carreta,25,838,3,33,14,Livre,15.4,OK,Moderado,1
+4530,refrigerada,serra,Manha,CHUVA,van,2,381,3,68,2,Intenso,12.0,PENDENTE,Alto,2
+4531,fragil,,noite,BOM,caminhao_toco,10,108,7,35,4,moderado,6.4,OK,Moderado,1
+4532,seca,serra,MANHA,TEMPORAL,caminhao_toco,20,444,12,15,3,livre,5.1,Ok,Moderado,1
+4533,alto_valor,litoral,tarde,bom,van,15,736,18,44,15,Livre,15.3,ok,Alto,2
+4534,Alto Valor,serra,manha,Bom,carreta,9,633,9,62,13,livre,12.2,ok,Alto,2
+4535,Seca,interior,MADRUGADA,bom,caminhao toco,4,461,15,63,1,Intenso,34.2,Pendente,Alto,2
+4536,Fragil,interior,noite,Bom,Vuc,0,128,3,43,10,livre,3.3,ok,Moderado,1
+4537,,serra,Noite,bom,Vuc,14,335,5,43,4,moderado,15.5,ok,Moderado,1
+4538,refrigerada,INTERESTADUAL,Noite,Chuva,Carreta,10,455,5,73,0,intenso,2.0,Pendente,Alto,2
+4539,ALTO VALOR,interior,NOITE,bom,Vuc,23,363,16,59,5,MODERADO,15.0,ok,Moderado,1
+4540,Perigosa,metropolitana,manha,BOM,vuc,4,781,6,13,13,intenso,21.7,Ok,Alto,2
+4541,SECA,litoral,madrugada,Bom,caminhao toco,17,529,13,30,15,intenso,13.7,pendente,Alto,2
+4542,Refrigerada,interior,tarde,Neblina,CARRETA,22,773,11,27,15,intenso,16.1,ok,Alto,2
+4543,REFRIGERADA,,TARDE,chuva,CARRETA,25,142,18,75,12,intenso,6.3,Ok,Baixo,0
+4544,FRAGIL,Metropolitana,,neblina,vuc,4,80,12,21,18,moderado,2.0,OK,Alto,2
+4545,Refrigerada,metropolitana,noite,bom,Caminhao Toco,13,188,10,7,18,moderado,12.7,ok,Moderado,1
+4546,alto valor,INTERESTADUAL,madrugada,Chuva,Van,14,109,9,79,5,Livre,18.6,Pendente,Alto,2
+4547,refrigerada,serra,tarde,Chuva,vuc,22,735,15,66,13,Livre,11.2,pendente,Alto,2
+4548,seca,INTERESTADUAL,Madrugada,CHUVA,carreta,16,741,8,25,3,livre,4.4,pendente,Alto,2
+4549,seca,metropolitana,tarde,NEBLINA,caminhao_toco,12,15,6,10,4,MODERADO,10.5,ok,Moderado,1
+4550,fragil,Interior,tarde,TEMPORAL,Carreta,17,102,2,71,10,intenso,10.3,OK,Moderado,1
+4551,refrigerada,Serra,manha,bom,VAN,3,51,0,11,14,livre,10.9,ok,Alto,2
+4552,REFRIGERADA,INTERESTADUAL,manha,bom,CARRETA,18,676,17,14,9,bloqueio,30.0,OK,Alto,2
+4553,Perigosa,interior,madrugada,bom,Caminhao Toco,18,572,0,58,6,moderado,14.5,ok,Moderado,1
+4554,perigosa,Interior,madrugada,bom,van,18,286,12,18,15,livre,14.6,pendente,Baixo,0
+4555,ALTO VALOR,SERRA,Madrugada,bom,vuc,9,103,6,46,18,livre,30.4,ok,Moderado,1
+4556,PERIGOSA,INTERIOR,Noite,bom,vuc,10,524,0,4,0,Livre,15.9,OK,Baixo,0
+4557,Alto Valor,Interior,MANHA,Bom,caminhao toco,0,238,18,35,11,livre,7.5,pendente,Alto,2
+4558,ALTO VALOR,Metropolitana,manha,BOM,Vuc,11,115,16,73,0,livre,12.8,ok,Moderado,1
+4559,,serra,MADRUGADA,Chuva,VAN,12,671,5,21,16,LIVRE,14.8,ok,Moderado,1
+4560,seca,INTERIOR,manha,BOM,Carreta,7,400,10,32,9,Livre,2.0,ok,Alto,2
+4561,Seca,Litoral,NOITE,chuva,Caminhao Toco,1,58,4,5,13,LIVRE,15.0,Ok,Moderado,1
+4562,Refrigerada,SERRA,Tarde,CHUVA,vuc,25,632,0,75,16,moderado,19.8,ok,Alto,2
+4563,perigosa,metropolitana,madrugada,Bom,carreta,5,185,11,24,10,LIVRE,11.7,OK,Moderado,1
+4564,Refrigerada,Interior,manha,temporal,CAMINHAO TOCO,11,280,1,15,12,livre,14.4,ok,Moderado,1
+4565,Refrigerada,INTERESTADUAL,madrugada,chuva,van,24,564,5,77,13,LIVRE,36.1,Pendente,Baixo,0
+4566,Perigosa,litoral,madrugada,Temporal,CARRETA,11,399,5,45,1,moderado,2.0,ok,Moderado,1
+4567,Alto Valor,serra,manha,bom,caminhao toco,3,264,7,70,4,MODERADO,7.9,Pendente,Alto,2
+4568,alto valor,metropolitana,manha,Temporal,van,6,836,1,46,6,intenso,22.5,OK,Alto,2
+4569,PERIGOSA,serra,Madrugada,CHUVA,Van,23,25,10,4,15,Moderado,14.8,Ok,Moderado,1
+4570,Fragil,METROPOLITANA,MADRUGADA,CHUVA,Van,14,825,13,63,6,INTENSO,7.5,ok,Alto,2
+4571,alto_valor,Serra,TARDE,CHUVA,Vuc,5,278,7,65,1,livre,11.8,Ok,Alto,2
+4572,seca,Interior,noite,bom,CARRETA,7,161,18,67,14,moderado,4.8,ok,Alto,2
+4573,Fragil,interior,Tarde,bom,vuc,6,481,7,71,1,Moderado,22.2,PENDENTE,Alto,2
+4574,seca,Serra,Tarde,bom,Van,14,398,5,6,14,Livre,16.5,Divergente,Moderado,1
+4575,perigosa,LITORAL,madrugada,temporal,Vuc,12,532,17,44,18,livre,22.5,ok,Alto,2
+4576,Seca,metropolitana,noite,bom,Caminhao Toco,3,422,11,58,0,Moderado,2.0,PENDENTE,Alto,2
+4577,REFRIGERADA,interestadual,tarde,Bom,carreta,1,839,17,61,6,livre,11.5,ok,Alto,2
+4578,refrigerada,Serra,tarde,chuva,VUC,9,355,0,32,0,Moderado,15.9,DIVERGENTE,Alto,2
+4579,PERIGOSA,litoral,tarde,CHUVA,vuc,17,837,3,29,7,moderado,2.7,Divergente,Alto,2
+4580,fragil,INTERIOR,TARDE,BOM,vuc,6,415,15,11,13,livre,19.6,OK,Moderado,1
+4581,fragil,interestadual,MANHA,BOM,carreta,16,529,2,3,10,intenso,15.9,ok,Moderado,1
+4582,Perigosa,INTERESTADUAL,Tarde,chuva,Caminhao Toco,24,67,17,22,5,intenso,16.7,OK,Alto,2
+4583,alto_valor,Interestadual,TARDE,bom,vuc,9,841,16,56,3,livre,2.8,OK,Alto,2
+4584,perigosa,interestadual,manha,BOM,caminhao toco,2,291,2,22,17,Moderado,14.3,OK,Alto,2
+4585,fragil,INTERESTADUAL,NOITE,BOM,vuc,17,443,2,64,7,INTENSO,13.8,ok,Moderado,1
+4586,alto valor,LITORAL,MANHA,chuva,carreta,1,444,11,63,9,MODERADO,21.4,Pendente,Alto,2
+4587,Perigosa,Metropolitana,noite,BOM,caminhao_toco,15,545,11,75,4,moderado,17.7,OK,Alto,2
+4588,fragil,litoral,TARDE,bom,Carreta,8,340,0,26,11,livre,17.9,OK,Alto,2
+4589,SECA,Metropolitana,tarde,bom,CARRETA,9,10,7,68,0,livre,7.1,OK,Moderado,1
+4590,fragil,litoral,Manha,bom,carreta,18,481,0,66,16,INTENSO,17.8,Ok,Moderado,1
+4591,ALTO VALOR,litoral,tarde,bom,van,11,467,11,49,10,LIVRE,27.6,divergente,Alto,2
+4592,FRAGIL,serra,MANHA,temporal,Caminhao Toco,16,742,9,17,1,bloqueio,13.2,ok,Alto,2
+4593,Perigosa,serra,madrugada,BOM,VUC,12,623,14,78,2,Livre,13.6,OK,Alto,2
+4594,Fragil,LITORAL,NOITE,BOM,van,24,192,13,5,11,moderado,19.5,OK,Baixo,0
+4595,fragil,INTERESTADUAL,manha,bom,CAMINHAO TOCO,7,321,16,59,8,moderado,29.2,ok,Alto,2
+4596,REFRIGERADA,interestadual,tarde,TEMPORAL,caminhao toco,2,710,5,13,6,Livre,11.6,DIVERGENTE,Alto,2
+4597,perigosa,Interestadual,madrugada,bom,Vuc,13,364,14,70,6,livre,29.4,ok,Alto,2
+4598,PERIGOSA,serra,MADRUGADA,BOM,Carreta,25,601,6,19,4,Bloqueio,12.6,OK,Moderado,1
+4599,alto valor,METROPOLITANA,TARDE,BOM,Caminhao Toco,5,559,8,41,6,livre,24.8,ok,Moderado,1
+4600,Perigosa,serra,madrugada,Bom,carreta,18,408,0,69,15,Intenso,8.2,ok,Alto,2
+4601,FRAGIL,litoral,noite,Bom,Vuc,11,315,8,46,4,MODERADO,13.3,ok,Alto,2
+4602,alto_valor,serra,Noite,TEMPORAL,carreta,19,259,3,35,12,livre,15.8,Ok,Moderado,1
+4603,ALTO VALOR,SERRA,MADRUGADA,Bom,CARRETA,18,677,6,79,5,livre,8.3,ok,Baixo,0
+4604,,serra,manha,bom,vuc,23,791,16,55,2,moderado,9.2,PENDENTE,Alto,2
+4605,refrigerada,LITORAL,Madrugada,Bom,caminhao toco,8,588,15,60,0,Moderado,17.3,Ok,Alto,2
+4606,fragil,metropolitana,tarde,bom,carreta,17,675,1,12,5,Moderado,21.3,ok,Moderado,1
+4607,perigosa,litoral,manha,Bom,caminhao toco,13,621,1,7,2,Moderado,5.7,ok,Moderado,1
+4608,fragil,METROPOLITANA,NOITE,chuva,caminhao toco,25,156,14,57,16,moderado,2.0,ok,Alto,2
+4609,Fragil,serra,NOITE,Temporal,van,25,336,14,53,12,livre,21.7,ok,Alto,2
+4610,Seca,Interestadual,NOITE,bom,carreta,20,425,11,20,6,intenso,12.9,ok,Moderado,1
+4611,alto_valor,Litoral,madrugada,Bom,vuc,1,85,16,25,16,Moderado,44.1,Ok,Moderado,1
+4612,Refrigerada,litoral,madrugada,Bom,carreta,15,718,16,13,7,INTENSO,20.0,Ok,Alto,2
+4613,alto_valor,metropolitana,noite,BOM,vuc,11,695,10,37,13,MODERADO,2.0,ok,Alto,2
+4614,Seca,Interestadual,noite,chuva,Carreta,10,252,0,32,3,Livre,11.4,ok,Baixo,0
+4615,seca,interestadual,tarde,chuva,Vuc,1,491,17,66,7,livre,19.9,ok,Alto,2
+4616,ALTO VALOR,Interior,MADRUGADA,bom,caminhao toco,11,731,11,51,4,moderado,19.2,Pendente,Alto,2
+4617,refrigerada,metropolitana,Manha,CHUVA,caminhao toco,16,369,14,73,14,livre,9.6,OK,Alto,2
+4618,alto_valor,INTERIOR,Manha,Chuva,VAN,11,654,18,69,9,moderado,2.3,Ok,Alto,2
+4619,Perigosa,serra,manha,temporal,vuc,25,662,16,60,11,MODERADO,22.0,Divergente,Alto,2
+4620,refrigerada,metropolitana,noite,bom,Van,6,602,0,54,8,Intenso,19.3,Divergente,Alto,2
+4621,SECA,SERRA,tarde,chuva,CARRETA,19,774,0,18,2,Livre,11.1,ok,Baixo,0
+4622,perigosa,metropolitana,madrugada,bom,carreta,0,508,18,31,11,livre,17.0,ok,Alto,2
+4623,PERIGOSA,METROPOLITANA,Tarde,bom,caminhao_toco,1,68,15,40,2,LIVRE,20.7,ok,Moderado,1
+4624,fragil,INTERIOR,TARDE,bom,CARRETA,9,399,8,38,15,LIVRE,19.9,ok,Moderado,1
+4625,seca,litoral,manha,BOM,van,19,34,16,35,15,Livre,19.2,OK,Moderado,1
+4626,Fragil,SERRA,madrugada,chuva,caminhao toco,18,29,7,31,12,MODERADO,2.8,Ok,Moderado,1
+4627,alto_valor,SERRA,noite,bom,van,6,206,8,30,0,moderado,2.3,OK,Alto,2
+4628,perigosa,,noite,bom,Caminhao Toco,19,452,9,14,13,livre,15.1,pendente,Moderado,1
+4629,PERIGOSA,interior,madrugada,neblina,Vuc,1,809,8,73,0,intenso,18.3,Ok,Alto,2
+4630,fragil,interior,MANHA,BOM,CAMINHAO TOCO,15,137,2,15,4,moderado,2.3,Pendente,Moderado,1
+4631,REFRIGERADA,METROPOLITANA,NOITE,Bom,CARRETA,14,125,2,4,14,Moderado,18.2,pendente,Alto,2
+4632,FRAGIL,SERRA,TARDE,bom,Caminhao Toco,6,659,14,40,5,moderado,10.2,OK,Alto,2
+4633,perigosa,METROPOLITANA,tarde,Chuva,vuc,0,110,8,5,11,MODERADO,19.8,pendente,Alto,2
+4634,Refrigerada,interior,manha,Chuva,carreta,22,613,13,12,2,INTENSO,2.0,ok,Alto,2
+4635,alto_valor,Metropolitana,madrugada,bom,Van,13,415,1,27,0,livre,29.8,Ok,Moderado,1
+4636,alto_valor,INTERIOR,MADRUGADA,BOM,carreta,16,518,14,34,9,moderado,7.3,OK,Alto,2
+4637,FRAGIL,interior,manha,Chuva,caminhao_toco,20,213,4,53,16,MODERADO,14.5,ok,Moderado,1
+4638,alto valor,INTERESTADUAL,MANHA,BOM,caminhao toco,12,151,14,64,6,Livre,16.7,pendente,Alto,2
+4639,FRAGIL,Metropolitana,madrugada,NEBLINA,caminhao toco,13,357,5,19,9,livre,29.7,DIVERGENTE,Moderado,1

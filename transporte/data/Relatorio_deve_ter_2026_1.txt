@@ -1,0 +1,13 @@
+Projeto: Classificador de risco de atraso em entregas
+
+Parceiro externo sugerido: instituicao parceira local com registros anonimizados para fins academicos.
+
+Arquivos principais:
+- data/entregas_logisticas_raw.csv: dados brutos do projeto.
+- entregas_logisticas_clean.csv: dados tratados gerados por limpeza.py.
+- classificadores.py: comparacao entre Arvore de Decisao, SVM e SVM com StandardScaler.
+- gerar_arvore_decisao.py: geracao da figura da Arvore de Decisao.
+- main.py: programa interativo para uma nova classificacao.
+
+Observacao sobre acuracia:
+O dataset foi gerado com variabilidade e ruido controlado para que os classificadores tenham desempenho realista e nao ultrapassem 83% nos testes padronizados deste projeto.
